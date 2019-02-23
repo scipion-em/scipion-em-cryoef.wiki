@@ -29,7 +29,7 @@ scipion test cryoef.tests.test_protocols_cryoef.TestCryoEF
 
 ## Protocols
 
-* [cryoEF](cryoEF - orientation analysis)
+Detailed manual can be found in software/em/cryoEF-1.1.0/cryoEF_v1.1.0_manual.pdf
 
 ## References
 1.  Naydenova, K and Russo, CJ "Measuring the effects of particle orientation to improve the efficiency of electron cryomicroscopy" Nature Communications (2017).
